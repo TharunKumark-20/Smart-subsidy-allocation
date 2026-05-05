@@ -1,0 +1,24 @@
+{
+  "model_file": "subsidy_model_v1.pkl",
+  "features": [
+    "acres",
+    "soil_type",
+    "irrigation_type",
+    "location",
+    "crop",
+    "income"
+  ],
+  "cat_cols": [
+    "soil_type",
+    "irrigation_type",
+    "location",
+    "crop"
+  ],
+  "num_cols": [
+    "acres",
+    "income"
+  ],
+  "mae_test": 5403.151309311763,
+  "r2_test": 0.9813955040845347,
+  "cv_neg_mae_mean": -7107.7140639819945
+}
